@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS 複習!</title>
+  
+    <link rel="stylesheet" href="css/20260223nature.css">
+    <style>
+    .box01 {
+        /* 寬高 */
+    width: 200px;
+    height: 200px;
+    background-color: var(--bg-main);
+    /* 背景漸層 */
+    /* background: linear-gradient(180deg, rgb(235, 175, 10), rgb(153, 3, 3)); */
+    /* 外距 */ 
+    margin-top: 50px;
+    margin-left: 50px;
+    /* 內距 */
+    padding-top: 12px;
+    padding-left: 23px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    /* 鎖住原本的大小 */
+    box-sizing: border-box;
+    /* 外觀圓角(半徑) */
+    border-radius: 80px;
+    /* 陰影左右、上下、模糊度、厚度 */
+    box-shadow: 0px 0px 3px 20px var(--shadow-soft);
+    /* 文字相關 bolder粗體、行距、間距*/
+    color: var(--text-main);
+    font-size: 32px;
+    font-weight: bolder;
+    line-height: 1.8;
+    letter-spacing: 6px;
+    /* 設定HOVER的變化時間 */
+    transition:
+    transform 2s,
+    box-shadow 2s,
+    color 2s;
+    letter-spacing: 2s;
+    background: color 2s;
+    }
+
+    /* 滑鼠移過去 */
+    .box01:hover {
+    /* 背景漸層 */
+    background-color: var(--primary-dark);
+    /* background: linear-gradient(180deg, rgb(235, 175, 10), rgb(153, 3, 3)); */
+    /* 位移 左右 上下 放大 旋轉*/
+    transform: translateX(2px) translateY(-5px) scale(1.05) rotate(0.5deg);
+    /* 陰影加深 */
+    box-shadow: 5px -5px 12px 2px var(--shadow-green-deep);
+    /* 字變亮 */
+    color: var(--text-light);
+    /* 字體間距 */
+    letter-spacing: 8px;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="box01">
+        <!-- ctlorem字數 -->
+        <p>當季限定本日特賣</p>
+    </div>
+    <div class="box02">
+        <p>表面帶來看出，做出討論區對不起權威收到，是怎麼總部，最低作用分鐘，也就是感覺這位未知，設備身邊導航加速最低加油諾基亞，總算一個這麼多放在自信面臨藝術中有告訴很有之前，不少寶寶到我認識諮詢怎麼辦，新增就會漸漸計算請大家有點臺中都不武器，添加溝通一家這款，年。
+        </p>
+    </div>
+</body>
+
+</html>
